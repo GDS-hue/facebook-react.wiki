@@ -1,42 +1,9 @@
-Before you begin, make sure you have the following installed:
+Welcome to the remix-run-remix wiki! This guide will help you set up your environment and run the application for the first time !!!
 
-Git – [Download & Install](https://git-scm.com/downloads)
+Contents!!
 
-[Language/Framework] – e.g., Node.js, Python, Java (link to official site)
-
-Code Editor – e.g., VS Code
-Follow these steps to get the project running locally:
-
+Prerequisites
 Clone the Repository
-
-git clone https://github.com/your-username/your-repo.git
-
-
-Navigate to the Project Directory
-
-cd your-repo
-
-
 Install Dependencies
-
-# Example for Node.js
-npm install
-
-# Example for Python
-pip install -r requirements.txt
-
-
-Set Up Environment Variables
-
-Copy the .env.example file to .env
-
-Fill in required keys (API keys, database URLs, etc.)
-
-Run the Project
-
-# Example for Node.js
-npm start
-
-# Example for Python
-python app.py
-
+Run the Development Server
+Build for Production NEXT STEP !!
